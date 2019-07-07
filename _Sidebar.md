@@ -3,3 +3,6 @@
 * Data mapper
 * Hexagonal architecture
 * Spring Data JPA and hexagonal architecture
+* Event Sourcing
+* CQRS with Axon
+
