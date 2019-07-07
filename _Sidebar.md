@@ -5,4 +5,4 @@
 * Spring Data JPA and hexagonal architecture
 * Event Sourcing
 * CQRS with Axon
-
+* Testing strategy followed
